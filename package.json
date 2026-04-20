@@ -1,0 +1,38 @@
+{
+  "name": "@mazhu/log-agg",
+  "version": "1.0.0",
+  "description": "多源日志聚合 CLI 工具 - 从文件、Docker、K8s、journald 聚合日志，统一格式搜索",
+  "main": "index.js",
+  "bin": {
+    "log-agg": "./bin/log-agg.js"
+  },
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "log",
+    "logs",
+    "aggregation",
+    "docker",
+    "kubernetes",
+    "k8s",
+    "journald",
+    "cli",
+    "tail",
+    "search",
+    "monitoring"
+  ],
+  "author": "Mike Wang <deepdadou@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepdadou/log-agg.git"
+  },
+  "bugs": {
+    "url": "https://github.com/deepdadou/log-agg/issues"
+  },
+  "homepage": "https://github.com/deepdadou/log-agg#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

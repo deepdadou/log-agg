@@ -1,0 +1,11 @@
+node_modules/
+*.log
+logs/
+.DS_Store
+.env
+.env.local
+coverage/
+*.tgz
+*.tar.gz
+dist/
+build/
